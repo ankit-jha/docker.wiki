@@ -11,4 +11,6 @@
 
 **docker ps -f "name=apache"** #Show container named apache
 
+**docker cp apache:/logs/messages.log ~/** #Copy logs from container named apache to home directory 
+
 **CTRL-p CTRL-q** # Exit a container and leave it running
