@@ -3,8 +3,12 @@
 
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
+**docker exec -it apache bash** #Log in bash shell of the container apache
+
 **docker ps** # Shows all running containers (ps Process Status)
 
 **docker ps** # Shows all containers
 
-**CTRL-p CTRL-q** # Exit a container and to leave it running use: 
+**docker ps -f "name=apache"** #Show container named apache
+
+**CTRL-p CTRL-q** # Exit a container and leave it running
