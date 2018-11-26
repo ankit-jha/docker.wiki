@@ -7,7 +7,7 @@
 
 **docker ps** # Shows all running containers (ps Process Status)
 
-**docker ps** # Shows all containers
+**docker ps -a** # Shows all containers
 
 **docker ps -f "name=apache"** #Show container named apache
 
