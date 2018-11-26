@@ -1,6 +1,10 @@
 
 **docker start 9aa4d10488e0** # Start a container with id 9aa4d10488e0
 
+**docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
+
+**docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Details](https://docs.docker.com/engine/reference/commandline/rm/))
+
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
 **docker exec -it apache bash** #Log in bash shell of the container apache
