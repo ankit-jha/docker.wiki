@@ -3,7 +3,7 @@
 
 **docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
 
-**docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Details](https://docs.docker.com/engine/reference/commandline/rm/))
+**docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Docs](https://docs.docker.com/engine/reference/commandline/rm/))
 
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
@@ -14,6 +14,8 @@
 **docker ps -a** # Shows all containers
 
 **docker ps -f "name=apache"** #Show container named apache
+
+**docker volume ls** #Show all docker volumes ([Docs](https://docs.docker.com/storage/volumes/#create-and-manage-volumes))
 
 **docker cp apache:/logs/messages.log ~/** #Copy logs from container named apache to home directory 
 
