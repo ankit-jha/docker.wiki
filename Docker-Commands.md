@@ -6,6 +6,8 @@
 
 **docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
 
+**docker system prune** #Removes all stopped containers, all dangling images and all unused networks
+
 **docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Docs](https://docs.docker.com/engine/reference/commandline/rm/))
 
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
