@@ -4,3 +4,5 @@
 
 **docker run -i -t -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin/conda install jupyter -y --quiet && mkdir /opt/notebooks && /opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='*' --port=8888 --no-browser --allow-root"** #Create and run the docker container from the image and then run jupyter notebook server
 
+**docker start 5e84a08c1c28 && docker exec -d -t 5e84a08c1c28 /bin/bash -c "/opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='*' --port=8888 --no-browser --allow-root"** #Start the docker container and then run jupyter notebook server in detached mode
+
