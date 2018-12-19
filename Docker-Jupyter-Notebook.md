@@ -1,0 +1,6 @@
+**docker pull continuumio/anaconda3** #Pull anaconda based docker image
+
+**docker run -i -t continuumio/anaconda3 /bin/bash** #Create and run the docker container from the image and then access shell 
+
+**docker run -i -t -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin/conda install jupyter -y --quiet && mkdir /opt/notebooks && /opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='*' --port=8888 --no-browser --allow-root"** #Create and run the docker container from the image and then run jupyter notebook server
+
