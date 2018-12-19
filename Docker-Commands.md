@@ -20,6 +20,8 @@
 
 **docker ps -f "name=apache"** #Show container named apache
 
+**docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
+
 **docker volume ls** #Show all docker volumes ([Docs](https://docs.docker.com/storage/volumes/#create-and-manage-volumes))
 
 **docker cp apache:/logs/messages.log ~/Downloads** #Copy logs from container named apache to host directory 
