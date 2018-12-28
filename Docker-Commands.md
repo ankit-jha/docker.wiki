@@ -14,6 +14,8 @@
 
 **docker exec -it apache bash** #Log in bash shell of the container apache
 
+**docker exec apache ls** #Run ls command in bash shell of the container apache and display output
+
 **docker ps** # Shows all running containers (ps Process Status)
 
 **docker ps -a** # Shows all containers
