@@ -12,7 +12,7 @@
 
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
-**docker exec -it apache bash** #Log in bash shell of the container apache
+**docker exec -it apache bash** #Log in bash shell of the container named apache
 
 **docker exec apache ls** #Run ls command in bash shell of the container apache and display output
 
@@ -21,6 +21,8 @@
 **docker ps -a** # Shows all containers
 
 **docker ps -f "name=apache"** #Show container named apache
+
+**docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
 **docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
 
