@@ -9,3 +9,6 @@
 
 ### Create and run the docker container from the image and then run jupyter notebook server mapped to /Users/dev/analyze on host machine
 `docker run -i -t -v /Users/dev/analyze:/opt/notebooks  -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin/conda install jupyter -y --quiet && /opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='*' --port=8888 --no-browser --allow-root"`
+
+### Get token for login from container named py3
+`docker exec -it py3 bash -c "jupyter notebook list"`
