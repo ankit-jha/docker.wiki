@@ -16,6 +16,8 @@
 
 **docker exec apache ls** #Run ls command in bash shell of the container apache and display output
 
+**docker exec apache sh -c "echo 1 & echo 2"** #Run any command in bash shell of the container apache and display output
+
 **docker ps** # Shows all running containers (ps Process Status)
 
 **docker ps -a** # Shows all containers
