@@ -24,7 +24,7 @@
 
 **docker ps -f "name=apache"** #Show container named apache
 
-**docker ps --format '{{.Names}}' ** #LIst only container names
+**docker ps --format '{{.Names}}'** #List only container names
 
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
