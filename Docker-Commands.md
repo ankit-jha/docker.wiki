@@ -24,6 +24,8 @@
 
 **docker ps -f "name=apache"** #Show container named apache
 
+**docker ps --format '{{.Names}}' ** #LIst only container names
+
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
 **docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
