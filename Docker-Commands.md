@@ -32,6 +32,8 @@
 
 **docker volume ls** #Show all docker volumes ([Docs](https://docs.docker.com/storage/volumes/#create-and-manage-volumes))
 
+**docker logs <container_id>**
+
 **docker cp apache:/logs/messages.log ~/Downloads** #Copy logs from container named apache to host directory 
 
 **docker cp ~/Downloads/messages.log apache:/home/logs/messagescopy.log** #Copy logs from host to apache container 
