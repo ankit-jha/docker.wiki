@@ -12,3 +12,6 @@
 
 ### Get token for login from container named py3
 `docker exec -it py3 bash -c "jupyter notebook list"`
+
+### Add R kernel
+`conda install -c r r-essentials`
