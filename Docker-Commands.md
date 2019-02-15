@@ -34,6 +34,8 @@
 
 **docker logs <container_id>**
 
+**docker container rename dev test** #Rename container from dev to test
+
 **docker cp apache:/logs/messages.log ~/Downloads** #Copy logs from container named apache to host directory 
 
 **docker cp ~/Downloads/messages.log apache:/home/logs/messagescopy.log** #Copy logs from host to apache container 
