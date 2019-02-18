@@ -14,7 +14,7 @@
 `docker exec -it py3 bash -c "jupyter notebook list"`
 
 ### Add R kernel
-`conda update conda`
-`conda install -c r r-base`
-`conda install -c r r-essentials`
+```conda update conda
+conda install -c r r-base
+conda install -c r r-essentials```
 
