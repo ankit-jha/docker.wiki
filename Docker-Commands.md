@@ -26,6 +26,8 @@
 
 **docker ps --format '{{.Names}}'** #List only container names
 
+**docker run -it --rm r-base /usr/bin/bash** #Remove the stopped containers (--rm) and run new r-base container in interactive mode
+
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
 **docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
