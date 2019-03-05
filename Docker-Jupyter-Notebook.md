@@ -19,5 +19,6 @@
 conda update conda
 conda install -c r r-base
 conda install -c r r-essentials
+conda install -c r r-devtools
 ```
 
