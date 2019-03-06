@@ -19,6 +19,15 @@
 conda update conda
 conda install -c r r-base
 conda install -c r r-essentials
-conda install -c r r-devtools
 ```
+### Install devtools 
+`conda install -c r r-devtools`
 
+### Install rword2vec via devtools
+```
+$ docker exec -it jupyter bash 
+/# R 
+> library(devtools)
+> options(unzip = "internal")
+> devtools::install_github("mukul13/rword2vec")
+```
