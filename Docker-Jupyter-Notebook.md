@@ -33,4 +33,5 @@ $ docker exec -it jupyter bash
 Dev Tools Installation issues
 
 https://github.com/r-lib/devtools/issues/1722#issuecomment-370019534
+
 https://github.com/conda-forge/r-devtools-feedstock/issues/4
