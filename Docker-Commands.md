@@ -45,3 +45,7 @@
 **docker cp ~/Downloads/messages.log apache:/home/logs/messagescopy.log** #Copy logs from host to apache container 
 
 **CTRL-p CTRL-q** # Exit a container and leave it running
+
+# Build Commands
+
+**docker build -t apiserver .** #Build docker image with name apiserver using `.` local context
