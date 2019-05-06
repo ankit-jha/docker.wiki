@@ -13,7 +13,7 @@ Q. How to create a docker container with high memory allocation and size ?
 `docker run --name jupyter -i -t -v /Users/dev/analyze:/opt/notebooks  -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin/conda install jupyter -y --quiet && mkdir -p /opt/notebooks && /opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8888 --no-browser --allow-root"`
 
 ### Get token for login from container named py3
-`docker exec -it py3 bash -c "jupyter notebook list"`
+`docker exec -it py3 bash "jupyter notebook list"`
 
 ### Add R kernel
 [R with Conda](https://docs.anaconda.com/anaconda/user-guide/tasks/use-r-language/)
