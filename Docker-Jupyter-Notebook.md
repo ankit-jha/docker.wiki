@@ -1,4 +1,5 @@
-Q. How to create a docker container with high memory allocation and size ?
+### Docker Image with custom memory and swap size
+docker build -m 3g --memory-swap -1 -f MyDockerfile .
 
 ### Pull anaconda based docker image
 `docker pull continuumio/anaconda3`
