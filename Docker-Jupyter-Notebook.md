@@ -1,5 +1,5 @@
 ### Docker Image with custom memory and swap size
-docker build -m 3g --memory-swap -1 -f MyDockerfile .
+`docker build -m 3g --memory-swap -1 -f MyDockerfile .`
 
 ### Pull anaconda based docker image
 `docker pull continuumio/anaconda3`
@@ -14,7 +14,7 @@ docker build -m 3g --memory-swap -1 -f MyDockerfile .
 `docker run --name jupyter -i -t -v /Users/dev/analyze:/opt/notebooks  -p 8888:8888 continuumio/anaconda3 /bin/bash -c "/opt/conda/bin/conda install jupyter -y --quiet && mkdir -p /opt/notebooks && /opt/conda/bin/jupyter notebook --notebook-dir=/opt/notebooks --ip='0.0.0.0' --port=8888 --no-browser --allow-root"`
 
 ### Get token for login from container named py3
-`docker exec -it py3 bash "jupyter notebook list"`
+`docker exec py3 bash -c "jupyter notebook list"`
 
 ### Add R kernel
 [R with Conda](https://docs.anaconda.com/anaconda/user-guide/tasks/use-r-language/)
