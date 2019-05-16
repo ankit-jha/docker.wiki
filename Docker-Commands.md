@@ -10,8 +10,6 @@
 
 **docker system prune** #Removes all stopped containers, all dangling images and all unused networks
 
-**docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Docs](https://docs.docker.com/engine/reference/commandline/rm/))
-
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
 **docker exec -it apache bash** #Log in bash shell of the container named apache
@@ -32,7 +30,11 @@
 
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
+**docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Docs](https://docs.docker.com/engine/reference/commandline/rm/))
+
 **docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
+
+**docker rm $(docker ps -a | grep "flask run" | awk '{ print $1 }')** #Remove container by pattern "flask run"
 
 **docker volume ls** #Show all docker volumes ([Docs](https://docs.docker.com/storage/volumes/#create-and-manage-volumes))
 
