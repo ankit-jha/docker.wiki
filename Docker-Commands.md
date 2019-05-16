@@ -28,8 +28,6 @@
 
 **docker run -it --rm r-base /usr/bin/bash** #Remove the stopped containers (--rm) and run new r-base container in interactive mode
 
-**docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
-
 **docker rm 9aa4d10488e0** # Remove the container with id 9aa4d10488e0([Docs](https://docs.docker.com/engine/reference/commandline/rm/))
 
 **docker rm $(docker stop $(docker ps -a -q -f ancestor=continuumio/anaconda3))** #Remove container by image name continuumio/anaconda3
@@ -41,6 +39,8 @@
 **docker logs <container_id>**
 
 **docker container rename dev test** #Rename container from dev to test
+
+**docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
 
 **docker cp apache:/logs/messages.log ~/Downloads** #Copy logs from container named apache to host directory 
 
