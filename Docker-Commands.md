@@ -8,6 +8,11 @@
 
 **docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
 
+**docker export 9aa4d10488e0** # Export is used to persist a container (not an image)
+
+**docker save myApp-v1** # Save is used to persist an image
+[Difference b/w docker save and docker export](https://tuhrig.de/difference-between-save-and-export-in-docker/)
+
 **docker system prune** #Removes all stopped containers, all dangling images and all unused networks
 
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
