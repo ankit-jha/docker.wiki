@@ -43,6 +43,8 @@
 
 **docker logs <container_id>**
 
+**docker inspect <container_id>/<image_id>** #Inspect detail information about docker objects
+
 **docker container rename dev test** #Rename container from dev to test
 
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
