@@ -15,6 +15,8 @@
 
 **docker system prune** #Removes all stopped containers, all dangling images and all unused networks
 
+**docker system df** #Provide summary about different docker objects
+
 **docker exec 9aa4d10488e0 ls** # Run a command in a running container with id 9aa4d10488e0
 
 **docker exec -it apache bash** #Log in bash shell of the container named apache
@@ -48,6 +50,8 @@
 **docker container rename dev test** #Rename container from dev to test
 
 **docker container rename 9aa4d10488e0 dev** #Rename container with id 9aa4d10488e0 to dev
+
+**docker container prune** #Remove all old stopped or exited containers
 
 **docker cp apache:/logs/messages.log ~/Downloads** #Copy logs from container named apache to host directory 
 
