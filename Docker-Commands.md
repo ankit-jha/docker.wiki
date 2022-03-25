@@ -8,6 +8,8 @@
 
 **docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
 
+**docker stop $(docker ps -a -q)** #Stop all containers
+
 **docker export 9aa4d10488e0** # Export is used to persist a container (not an image)
 
 **docker save myApp-v1** # Save is used to persist an image
@@ -32,6 +34,8 @@
 **docker ps -f "name=apache"** #Show container named apache
 
 **docker ps --format '{{.Names}}'** #List only container names
+
+**docker rm -f $(docker ps -a -q)** #Remove all containers (active and stopped)
 
 **docker run -it --rm r-base /usr/bin/bash** #Remove the stopped containers (--rm) and run new r-base container in interactive mode
 
