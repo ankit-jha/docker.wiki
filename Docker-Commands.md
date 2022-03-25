@@ -4,6 +4,8 @@
 
 **docker image rm b2cc18a9f62f** #Remove docker image with id b2cc18a9f62f
 
+**docker rmi $(docker images -q)** #Remove all images
+
 **docker start 9aa4d10488e0** # Start a container with id 9aa4d10488e0
 
 **docker stop 9aa4d10488e0** # Stops a running container with id 9aa4d10488e0
