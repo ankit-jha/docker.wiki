@@ -55,6 +55,8 @@
 
 **docker logs <container_id> --timestamps** #Add timestamps to logs
 
+**docker logs --follow --tail 10 container_name** #Stream container logs from last 10 lines
+
 **docker inspect <container_id>/<image_id>** #Inspect detail information about docker objects
 
 **docker container rename dev test** #Rename container from dev to test
